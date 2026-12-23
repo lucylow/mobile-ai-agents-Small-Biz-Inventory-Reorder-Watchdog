@@ -10,6 +10,12 @@
 
 ---
 
+![](https://github.com/lucylow/mobile-ai-agents-Small-Biz-Inventory-Reorder-Watchdog/blob/main/433.png?raw=true)
+
+![](https://github.com/lucylow/mobile-ai-agents-Small-Biz-Inventory-Reorder-Watchdog/blob/main/4324.png?raw=true)
+
+
+
 ## 1. Overview
 
 StockPilot is an AI-powered inventory management and replenishment platform designed for small businesses that need to maintain healthy stock levels without constantly monitoring spreadsheets, manually checking shelves, or calculating reorder quantities.
